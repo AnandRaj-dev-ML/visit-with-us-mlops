@@ -15,7 +15,7 @@ from huggingface_hub.utils import RepositoryNotFoundError
 # -----------------------------
 # MLflow configuration
 # -----------------------------
-mlflow.set_experiment("Wellness_Tourism_Experiment")
+#mlflow.set_experiment("Wellness_Tourism_Experiment")
 
 # -----------------------------
 # Hugging Face configuration

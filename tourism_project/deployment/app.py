@@ -12,7 +12,7 @@ model = joblib.load(model_path)
 # ----------------------------------
 st.title("Wellness Tourism Package Prediction")
 st.write("""
-This application predicts whether a customer is likely to purchase the 
+This application predicts whether a customer is likely to purchase the
 **Wellness Tourism Package** based on customer demographics and interaction details.
 """)
 
@@ -80,8 +80,8 @@ if st.button("Predict Purchase"):
     st.subheader("Prediction Result")
 
     if prediction == 1:
-        st.success(f"✅ Customer is **likely to purchase** the Wellness Package  
+        st.success(f"✅ Customer is **likely to purchase** the Wellness Package
         (Probability: {probability:.2f})")
     else:
-        st.warning(f"❌ Customer is **unlikely to purchase** the Wellness Package  
+        st.warning(f"❌ Customer is **unlikely to purchase** the Wellness Package
         (Probability: {probability:.2f})")
